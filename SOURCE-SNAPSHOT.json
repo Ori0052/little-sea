@@ -1,5 +1,6 @@
 {
-  "sourceCommit": "96d1e42b4eb0bddb3849eb2a841143b9c5803f5c",
-  "site": "https://little-sea.rhfenrdltkfk.chatgpt.site",
-  "note": "Source snapshot for nightly ocean rest player and optional local sleep diary; web + Apps in Toss builds."
+  "sourceCommit": "88eeff4abc8bdd7342f18ff0d6740ca5329b2b74",
+  "baseVersion": 110,
+  "baseSourceCommit": "96d1e42b4eb0bddb3849eb2a841143b9c5803f5c",
+  "scope": "Toss review build: sitting label, explicit dimmed playback controls and native listening policy. Public site remains v110; main preserves v111."
 }

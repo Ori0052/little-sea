@@ -33,3 +33,18 @@
 @media(max-height:640px){.sea-nightly-rest .asmr-scene{min-height:90px}.sea-nightly-rest .asmr-heading p{line-height:1.65}}
 .sea-nightly-rest .asmr-header{height:44px;min-height:44px;padding:0;margin:0;inset:auto;transform:none}
 .sea-nightly-rest .rest-page[inert]{visibility:hidden}
+
+/* The visible player and dim screen report the same explicit playback state. */
+.rest-player-status{flex:1;min-width:0;padding:6px 0}
+.rest-playback-state{margin:0;font-size:12px;line-height:1.6;color:var(--asmr-ink);word-break:keep-all}
+.rest-player-status .rest-timer-status{max-width:none;margin-top:3px;font-size:10px;line-height:1.6}
+.rest-native-notice{margin:3px 0 10px;font-size:11px;line-height:1.6;color:var(--asmr-muted);word-break:keep-all}
+.sea-nightly-rest .rest-dark-screen{gap:20px;padding:calc(28px + var(--sea-safe-top,env(safe-area-inset-top,0px))) 24px calc(28px + var(--sea-safe-bottom,env(safe-area-inset-bottom,0px)));overflow-y:auto;box-sizing:border-box;text-align:center}
+.rest-dark-status{width:min(100%,320px)}
+.rest-dark-screen .rest-playback-state{font-size:16px;line-height:1.7;color:#c8d1e1}
+.rest-dark-screen .rest-timer-status{max-width:none;margin:8px 0 0;font-size:12px;line-height:1.7;color:#9ba8bf}
+.sea-nightly-rest .rest-dark-screen>.rest-dark-toggle{width:min(100%,280px);border-radius:18px;background:var(--sea-brand-pressed);border-color:var(--sea-brand-pressed);color:var(--sea-brand-ink);font-size:15px}
+.rest-dark-screen .asmr-error{width:min(100%,320px);margin:0;font-size:13px;line-height:1.7;color:#e9b6bb;word-break:keep-all}
+.rest-native-dim-notice{width:min(100%,320px);margin:0;font-size:12px;line-height:1.7;color:#9ba8bf;word-break:keep-all}
+@media(max-width:350px){.rest-playback-state{font-size:11px}.rest-native-notice{font-size:10px}.rest-player-status .rest-timer-status{font-size:10px}}
+@media(max-height:640px){.sea-nightly-rest.is-native-rest .asmr-scene{min-height:56px}.sea-nightly-rest.is-native-rest .asmr-heading{margin-top:2px}.sea-nightly-rest.is-native-rest .asmr-heading h1{font-size:24px;line-height:1.35}.sea-nightly-rest.is-native-rest .asmr-heading p{line-height:1.5}.rest-native-notice{margin:1px 0 6px;line-height:1.5}.rest-player-status{padding:4px 0}.rest-player-status .rest-timer-status{margin-top:1px}.sea-nightly-rest .rest-dark-screen{gap:14px}.rest-dark-screen .rest-playback-state{font-size:14px}}
